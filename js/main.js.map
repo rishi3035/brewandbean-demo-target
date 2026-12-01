@@ -1,0 +1,1 @@
+{"version":3,"file":"main.js","sources":["../../src/main.ts"],"sourcesContent":["// DEMO: original TypeScript source leaked via public source map\nexport const API_BASE = 'http://api.brewandbean.example';\n"],"names":[],"mappings":"AAAA"}
